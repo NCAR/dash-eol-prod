@@ -32,9 +32,7 @@
             <gco:CharacterString>EOL Data Support</gco:CharacterString>
          </gmd:individualName>
          <gmd:organisationName>
-            <gmx:Anchor xlink:href="https://ror.org/02b5sc606"
-                        xlink:title="NSF NCAR Earth Observing Laboratory"
-                        xlink:actuate="onRequest">NSF NCAR Earth Observing Laboratory</gmx:Anchor>
+            <gco:CharacterString>UCAR/NCAR - Earth Observing Laboratory</gco:CharacterString>
          </gmd:organisationName>
          <gmd:positionName>
             <gco:CharacterString>EOL Data Support</gco:CharacterString>
@@ -79,7 +77,7 @@
       </gmd:CI_ResponsibleParty>
    </gmd:contact>
    <gmd:dateStamp>
-      <gco:DateTime>2026-11-09T20:18:32Z</gco:DateTime>
+      <gco:DateTime>2026-12-09T22:34:48Z</gco:DateTime>
    </gmd:dateStamp>
    <gmd:metadataStandardName>
       <gco:CharacterString>ISO 19115-2 Geographic Information - Metadata - Part 2: Extensions for Imagery and Gridded Data</gco:CharacterString>
@@ -210,9 +208,7 @@
                            <gmd:citedResponsibleParty>
                               <gmd:CI_ResponsibleParty>
                                  <gmd:organisationName>
-                                    <gmx:Anchor xlink:href="https://ror.org/02b5sc606"
-                                                xlink:title="NSF NCAR Earth Observing Laboratory"
-                                                xlink:actuate="onRequest">NSF NCAR Earth Observing Laboratory</gmx:Anchor>
+                                    <gco:CharacterString>UCAR/NCAR - Earth Observing Laboratory</gco:CharacterString>
                                  </gmd:organisationName>
                                  <gmd:positionName>
                                     <gco:CharacterString>EOL Data Support</gco:CharacterString>
@@ -275,9 +271,7 @@
                <gmd:citedResponsibleParty>
                   <gmd:CI_ResponsibleParty>
                      <gmd:organisationName>
-                        <gmx:Anchor xlink:href="https://ror.org/02b5sc606"
-                                    xlink:title="NSF NCAR Earth Observing Laboratory"
-                                    xlink:actuate="onRequest">NSF NCAR Earth Observing Laboratory</gmx:Anchor>
+                        <gco:CharacterString>UCAR/NCAR - Earth Observing Laboratory</gco:CharacterString>
                      </gmd:organisationName>
                      <gmd:positionName>
                         <gco:CharacterString>EOL Data Support</gco:CharacterString>
@@ -327,7 +321,7 @@
                         <gco:CharacterString>Sidney Katz</gco:CharacterString>
                      </gmd:individualName>
                      <gmd:organisationName>
-                        <gco:CharacterString>NOAA Environmental Modeling Center</gco:CharacterString>
+                        <gco:CharacterString>NCEP/EMC</gco:CharacterString>
                      </gmd:organisationName>
                      <gmd:contactInfo>
                         <gmd:CI_Contact>
@@ -368,12 +362,10 @@
                <gmd:citedResponsibleParty>
                   <gmd:CI_ResponsibleParty>
                      <gmd:individualName>
-                        <gmx:Anchor xlink:href="https://orcid.org/0000-0001-7809-7576"
-                                    xlink:title="Jun Du"
-                                    xlink:actuate="onRequest">Jun Du</gmx:Anchor>
+                        <gco:CharacterString>Jun Du</gco:CharacterString>
                      </gmd:individualName>
                      <gmd:organisationName>
-                        <gco:CharacterString>NOAA Environmental Modeling Center</gco:CharacterString>
+                        <gco:CharacterString>NOAA</gco:CharacterString>
                      </gmd:organisationName>
                      <gmd:contactInfo>
                         <gmd:CI_Contact>
@@ -407,9 +399,7 @@
                   <gco:CharacterString>EOL Data Support</gco:CharacterString>
                </gmd:individualName>
                <gmd:organisationName>
-                  <gmx:Anchor xlink:href="https://ror.org/02b5sc606"
-                              xlink:title="NSF NCAR Earth Observing Laboratory"
-                              xlink:actuate="onRequest">NSF NCAR Earth Observing Laboratory</gmx:Anchor>
+                  <gco:CharacterString>UCAR/NCAR - Earth Observing Laboratory</gco:CharacterString>
                </gmd:organisationName>
                <gmd:positionName>
                   <gco:CharacterString>EOL Data Support</gco:CharacterString>
@@ -456,12 +446,10 @@
          <gmd:pointOfContact>
             <gmd:CI_ResponsibleParty>
                <gmd:individualName>
-                  <gmx:Anchor xlink:href="https://orcid.org/0000-0001-7809-7576"
-                              xlink:title="Jun Du"
-                              xlink:actuate="onRequest">Jun Du</gmx:Anchor>
+                  <gco:CharacterString>Jun Du</gco:CharacterString>
                </gmd:individualName>
                <gmd:organisationName>
-                  <gco:CharacterString>NOAA Environmental Modeling Center</gco:CharacterString>
+                  <gco:CharacterString>NOAA</gco:CharacterString>
                </gmd:organisationName>
                <gmd:contactInfo>
                   <gmd:CI_Contact>
@@ -564,13 +552,13 @@
          <gmd:descriptiveKeywords>
             <gmd:MD_Keywords>
                <gmd:keyword>
+                  <gco:CharacterString>Precipitation</gco:CharacterString>
+               </gmd:keyword>
+               <gmd:keyword>
                   <gco:CharacterString>Surface</gco:CharacterString>
                </gmd:keyword>
                <gmd:keyword>
                   <gco:CharacterString>Land Based</gco:CharacterString>
-               </gmd:keyword>
-               <gmd:keyword>
-                  <gco:CharacterString>Precipitation</gco:CharacterString>
                </gmd:keyword>
             </gmd:MD_Keywords>
          </gmd:descriptiveKeywords>
@@ -656,7 +644,7 @@
                      <gmd:extent>
                         <gml:TimePeriod gml:id="boundingTemporalExtent">
                            <gml:beginPosition>1995-01-11T00:00:00Z</gml:beginPosition>
-                           <gml:endPosition>2026-09-30T23:59:59Z</gml:endPosition>
+                           <gml:endPosition>2023-08-31T23:59:59Z</gml:endPosition>
                         </gml:TimePeriod>
                      </gmd:extent>
                   </gmd:EX_TemporalExtent>
@@ -672,9 +660,7 @@
                <gmd:distributorContact>
                   <gmd:CI_ResponsibleParty>
                      <gmd:organisationName>
-                        <gmx:Anchor xlink:href="https://ror.org/02b5sc606"
-                                    xlink:title="NSF NCAR Earth Observing Laboratory"
-                                    xlink:actuate="onRequest">NSF NCAR Earth Observing Laboratory</gmx:Anchor>
+                        <gco:CharacterString>UCAR/NCAR - Earth Observing Laboratory</gco:CharacterString>
                      </gmd:organisationName>
                      <gmd:positionName>
                         <gco:CharacterString>EOL Data Support</gco:CharacterString>
@@ -723,7 +709,7 @@
          <gmd:transferOptions>
             <gmd:MD_DigitalTransferOptions>
                <gmd:transferSize>
-                  <gco:Real>21482</gco:Real>
+                  <gco:Real>20959</gco:Real>
                </gmd:transferSize>
                <gmd:onLine>
                   <gmd:CI_OnlineResource>

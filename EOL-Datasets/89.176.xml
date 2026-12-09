@@ -32,9 +32,7 @@
             <gco:CharacterString>EOL Data Support</gco:CharacterString>
          </gmd:individualName>
          <gmd:organisationName>
-            <gmx:Anchor xlink:href="https://ror.org/02b5sc606"
-                        xlink:title="NSF NCAR Earth Observing Laboratory"
-                        xlink:actuate="onRequest">NSF NCAR Earth Observing Laboratory</gmx:Anchor>
+            <gco:CharacterString>UCAR/NCAR - Earth Observing Laboratory</gco:CharacterString>
          </gmd:organisationName>
          <gmd:positionName>
             <gco:CharacterString>EOL Data Support</gco:CharacterString>
@@ -79,7 +77,7 @@
       </gmd:CI_ResponsibleParty>
    </gmd:contact>
    <gmd:dateStamp>
-      <gco:DateTime>2026-04-24T18:05:52Z</gco:DateTime>
+      <gco:DateTime>2026-12-09T22:34:27Z</gco:DateTime>
    </gmd:dateStamp>
    <gmd:metadataStandardName>
       <gco:CharacterString>ISO 19115-2 Geographic Information - Metadata - Part 2: Extensions for Imagery and Gridded Data</gco:CharacterString>
@@ -95,7 +93,7 @@
          <gmd:citation>
             <gmd:CI_Citation>
                <gmd:title>
-                  <gco:CharacterString>Giant Nuclei Impactor (GNI) NaCl-equivalent Sea-Salt Size Distributions</gco:CharacterString>
+                  <gco:CharacterString>VOCALS Giant Nuclei Impactor (GNI) NaCl-equivalent Sea-Salt Size Distributions</gco:CharacterString>
                </gmd:title>
                <gmd:alternateTitle>
                   <gco:CharacterString>89.176</gco:CharacterString>
@@ -122,7 +120,7 @@
                      <gmd:authority>
                         <gmd:CI_Citation>
                            <gmd:title>
-                              <gco:CharacterString>Giant Nuclei Impactor (GNI) NaCl-equivalent Sea-Salt Size Distributions</gco:CharacterString>
+                              <gco:CharacterString>VOCALS Giant Nuclei Impactor (GNI) NaCl-equivalent Sea-Salt Size Distributions</gco:CharacterString>
                            </gmd:title>
                            <gmd:date>
                               <gmd:CI_Date>
@@ -138,9 +136,7 @@
                            <gmd:citedResponsibleParty>
                               <gmd:CI_ResponsibleParty>
                                  <gmd:organisationName>
-                                    <gmx:Anchor xlink:href="https://ror.org/02b5sc606"
-                                                xlink:title="NSF NCAR Earth Observing Laboratory"
-                                                xlink:actuate="onRequest">NSF NCAR Earth Observing Laboratory</gmx:Anchor>
+                                    <gco:CharacterString>UCAR/NCAR - Earth Observing Laboratory</gco:CharacterString>
                                  </gmd:organisationName>
                                  <gmd:positionName>
                                     <gco:CharacterString>EOL Data Support</gco:CharacterString>
@@ -203,9 +199,7 @@
                <gmd:citedResponsibleParty>
                   <gmd:CI_ResponsibleParty>
                      <gmd:organisationName>
-                        <gmx:Anchor xlink:href="https://ror.org/02b5sc606"
-                                    xlink:title="NSF NCAR Earth Observing Laboratory"
-                                    xlink:actuate="onRequest">NSF NCAR Earth Observing Laboratory</gmx:Anchor>
+                        <gco:CharacterString>UCAR/NCAR - Earth Observing Laboratory</gco:CharacterString>
                      </gmd:organisationName>
                      <gmd:positionName>
                         <gco:CharacterString>EOL Data Support</gco:CharacterString>
@@ -252,12 +246,12 @@
                <gmd:citedResponsibleParty>
                   <gmd:CI_ResponsibleParty>
                      <gmd:individualName>
-                        <gmx:Anchor xlink:href="https://orcid.org/0000-0002-2504-1277"
+                        <gmx:Anchor xlink:href="https://orcid.org/https://orcid.org/0000-0002-2504-1277"
                                     xlink:title="Jorgen Jensen"
                                     xlink:actuate="onRequest">Jorgen Jensen</gmx:Anchor>
                      </gmd:individualName>
                      <gmd:organisationName>
-                        <gco:CharacterString>NSF NCAR Earth Observing Laboratory</gco:CharacterString>
+                        <gco:CharacterString>NCAR/EOL</gco:CharacterString>
                      </gmd:organisationName>
                      <gmd:positionName>
                         <gco:CharacterString>Project Scientist</gco:CharacterString>
@@ -313,9 +307,7 @@
                   <gco:CharacterString>EOL Data Support</gco:CharacterString>
                </gmd:individualName>
                <gmd:organisationName>
-                  <gmx:Anchor xlink:href="https://ror.org/02b5sc606"
-                              xlink:title="NSF NCAR Earth Observing Laboratory"
-                              xlink:actuate="onRequest">NSF NCAR Earth Observing Laboratory</gmx:Anchor>
+                  <gco:CharacterString>UCAR/NCAR - Earth Observing Laboratory</gco:CharacterString>
                </gmd:organisationName>
                <gmd:positionName>
                   <gco:CharacterString>EOL Data Support</gco:CharacterString>
@@ -362,9 +354,7 @@
          <gmd:pointOfContact>
             <gmd:CI_ResponsibleParty>
                <gmd:organisationName>
-                  <gmx:Anchor xlink:href="https://ror.org/02b5sc606"
-                              xlink:title="NSF NCAR Earth Observing Laboratory"
-                              xlink:actuate="onRequest">NSF NCAR Earth Observing Laboratory</gmx:Anchor>
+                  <gco:CharacterString>UCAR/NCAR - Earth Observing Laboratory</gco:CharacterString>
                </gmd:organisationName>
                <gmd:positionName>
                   <gco:CharacterString>EOL Data Support</gco:CharacterString>
@@ -414,7 +404,7 @@
                   <gco:CharacterString>Stuart Beaton</gco:CharacterString>
                </gmd:individualName>
                <gmd:organisationName>
-                  <gco:CharacterString>NSF NCAR Earth Observing Laboratory</gco:CharacterString>
+                  <gco:CharacterString>UCAR/NCAR/RAF</gco:CharacterString>
                </gmd:organisationName>
                <gmd:contactInfo>
                   <gmd:CI_Contact>
@@ -458,15 +448,12 @@
                   <gco:CharacterString>Karl Schwenz</gco:CharacterString>
                </gmd:individualName>
                <gmd:organisationName>
-                  <gco:CharacterString>NSF NCAR Earth Observing Laboratory</gco:CharacterString>
+                  <gco:CharacterString>NCAR EOL</gco:CharacterString>
                </gmd:organisationName>
                <gmd:contactInfo>
                   <gmd:CI_Contact>
                      <gmd:address>
                         <gmd:CI_Address>
-                           <gmd:deliveryPoint>
-                              <gco:CharacterString>EOL</gco:CharacterString>
-                           </gmd:deliveryPoint>
                            <gmd:electronicMailAddress>
                               <gco:CharacterString>schwenz@ucar.edu</gco:CharacterString>
                            </gmd:electronicMailAddress>
@@ -529,7 +516,7 @@
          <gmd:descriptiveKeywords>
             <gmd:MD_Keywords>
                <gmd:keyword>
-                  <gco:CharacterString>NSF NCAR C-130</gco:CharacterString>
+                  <gco:CharacterString>NSF/NCAR C-130</gco:CharacterString>
                </gmd:keyword>
                <gmd:type>
                   <gmd:MD_KeywordTypeCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode"
@@ -642,9 +629,7 @@
                <gmd:distributorContact>
                   <gmd:CI_ResponsibleParty>
                      <gmd:organisationName>
-                        <gmx:Anchor xlink:href="https://ror.org/02b5sc606"
-                                    xlink:title="NSF NCAR Earth Observing Laboratory"
-                                    xlink:actuate="onRequest">NSF NCAR Earth Observing Laboratory</gmx:Anchor>
+                        <gco:CharacterString>UCAR/NCAR - Earth Observing Laboratory</gco:CharacterString>
                      </gmd:organisationName>
                      <gmd:positionName>
                         <gco:CharacterString>EOL Data Support</gco:CharacterString>
@@ -695,13 +680,13 @@
                <gmd:onLine>
                   <gmd:CI_OnlineResource>
                      <gmd:linkage>
-                        <gmd:URL>https://data.eol.ucar.edu/dataset/89.176</gmd:URL>
+                        <gmd:URL>https://localhost:8443/zinc/dataset/89.176</gmd:URL>
                      </gmd:linkage>
                      <gmd:protocol>
                         <gco:CharacterString>https</gco:CharacterString>
                      </gmd:protocol>
                      <gmd:name>
-                        <gco:CharacterString>Giant Nuclei Impactor (GNI) NaCl-equivalent Sea-Salt Size Distributions homepage</gco:CharacterString>
+                        <gco:CharacterString>VOCALS Giant Nuclei Impactor (GNI) NaCl-equivalent Sea-Salt Size Distributions homepage</gco:CharacterString>
                      </gmd:name>
                      <gmd:description>
                         <gco:CharacterString>Dataset homepage</gco:CharacterString>
